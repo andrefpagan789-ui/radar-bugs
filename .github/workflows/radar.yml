@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Varrer
-        run: python3 nuvem.py > saida.txt || true
+        run: python3 nuvem.py | tee saida.txt || true
       - name: Novos achados
         run: python3 novos.py
       - name: Abrir issue
